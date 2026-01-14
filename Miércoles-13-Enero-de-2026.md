@@ -13,6 +13,7 @@ Revisión de tareas y nomenclatura de ramas
 - Actas: Se recogerán haciendo uso de Github Wiki 
 - Implementación de ISSUE_TEMPLATES en el proyecto enlazado con GitProjects para automatizar creación de issues, tareas y que sigamos todos la misma nomenclatura. feature/#nº<nombre_rama>
 - Revisión del briefing para ver las tareas pendientes importantes por hacer.
+- Código y comentarios en inglés.
 
 
   
