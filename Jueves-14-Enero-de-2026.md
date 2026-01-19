@@ -10,6 +10,7 @@ Asignación de roles en el proyecto y revisión de tareas
 - Avance del proyecto y revisión de tareas en tablero Kanban 
 
 ### Actividades de hoy:
-- Scrum Master: Alfonso
-- Product Owner: Óscar
-- Developer: Mónica, Noé, Teo, Óscar, Alfonso.
+* Definir asignación de roles del equipo
+`- Scrum Master: Alfonso`
+`- Product Owner: Óscar`
+`- Developer: Mónica, Noé, Teo, Óscar, Alfonso.`
