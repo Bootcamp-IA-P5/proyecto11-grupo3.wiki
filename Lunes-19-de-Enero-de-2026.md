@@ -12,4 +12,4 @@ Finalizar tareas: Publicación Medium Article
 - Presentación --> Iniciada para la entrega del proyecto
 
 ### Actividades de hoy:
-- PR para agregar PEXELS y UNPLASH como simuladores de generación de imágenes de IA (debido a que a veces se sobrepasa el número de créditos por las  pruebas).
+- PR para agregar PEXELS y UNPLASH como simuladores de generación de imágenes de IA (debido a que a veces se sobrepasa el número de créditos por las  pruebas para REPLICATE o HUGGINGFACE).
