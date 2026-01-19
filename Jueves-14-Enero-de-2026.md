@@ -11,6 +11,6 @@ Asignación de roles en el proyecto y revisión de tareas
 
 ### Actividades de hoy:
 * Definir asignación de roles del equipo
-`- Scrum Master: Alfonso`
-`- Product Owner: Óscar`
+`- Scrum Master: Alfonso`  Facilitación de dailies, eliminación de impedimentos, seguimiento de sprint
+`- Product Owner: Óscar`   Definición de requisitos, priorización de backlog, validación de entregables
 `- Developer: Mónica, Noé, Teo, Óscar, Alfonso.`
