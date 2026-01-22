@@ -1,4 +1,4 @@
-# Daily Scrum – Martes 12 de Enero de 2026
+# Daily Scrum – Martes 13 de Enero de 2026
 
 ### Asistentes: 
 Óscar, Mónica y Alfonso 
