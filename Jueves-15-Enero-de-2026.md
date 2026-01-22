@@ -1,4 +1,4 @@
-# Daily Scrum – Jueves 14 Enero de 2026
+# Daily Scrum – Jueves 15 Enero de 2026
 
 ### Asistentes: 
 Óscar, Teo, Noé, Mónica y Alfonso 
